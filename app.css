@@ -223,3 +223,6 @@ button.bct img{aspect-ratio:1240/1754}
 @media(max-width:600px){.efg.pstrip.pgal.pv-afflelou{grid-template-columns:1fr 1fr;gap:6px}.efg.pstrip.pgal.pv-afflelou button:has(img[src*="afflelou-07"]){grid-column:span 2}.efg.pstrip.pgal.pv-afflelou button:has(img[src*="afflelou-07"]) img{aspect-ratio:3/2!important}}
 .efg.pstrip.pgal.pv-afflelou{grid-auto-rows:calc((100cqw - 20px)/3*1.5);grid-auto-flow:dense}.efg.pstrip.pgal.pv-afflelou button{height:100%}.efg.pstrip.pgal.pv-afflelou img{aspect-ratio:auto!important;height:100%!important}
 @media(max-width:600px){.efg.pstrip.pgal.pv-afflelou{grid-auto-rows:calc((100cqw - 6px)/2*1.5)}.efg.pstrip.pgal.pv-afflelou button:has(img[src*="afflelou-07"]){grid-row:auto}}
+.vid .vt,.vcap .vt{display:block;color:var(--mute);font-size:12px;font-weight:400;margin-top:2px;line-height:1.3}
+.vcap{margin:8px 0 30px}
+@media(max-width:700px){.vids.vall{display:grid!important;grid-template-columns:1fr 1fr;gap:16px 8px!important;overflow:visible}.vids.vall .vid{flex:none!important}.vids.vall figcaption a{font-size:13px!important}}
