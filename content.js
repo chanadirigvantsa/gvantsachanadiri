@@ -28,7 +28,7 @@ window.SITE = {
       },
       {
         "h": "Editorial & Social",
-        "t": "As editorial lead of an art and fashion magazine: topics, fashion editorials, interviews and a recognisable Instagram look, from photo selection and layout to type and copy."
+        "t": "As editorial lead of an art and fashion magazine: topics, fashion editorials, interviews and a recognisable Instagram look, from photo selection and layout to type and copy. I also worked with influencers, running gifting with partner brands such as Moët & Chandon."
       }
     ]
   },
