@@ -12,7 +12,7 @@ window.SITE = {
     "sec": [
           {
                 "h": "Image & Visual Content Production",
-                "t": "End-to-end photo and video productions for fashion, beauty and product campaigns, from creative briefing and pre-production to shoot coordination, retouching and final asset delivery. Photographers, directors, stylists, retouchers, makeup artists and talent, with quality, timelines and budgets in check."
+                "t": "End-to-end photo and video productions for fashion, beauty, spirits, automotive and product campaigns, from creative briefing and pre-production to shoot coordination, retouching and final asset delivery. Photographers, directors, stylists, retouchers, makeup artists and talent, with quality, timelines and budgets in check."
           },
           {
                 "h": "Brand Image & Visual Consistency",
