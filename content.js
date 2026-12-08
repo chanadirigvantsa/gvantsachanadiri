@@ -16,29 +16,30 @@ window.SITE = {
           },
           {
                 "h": "Brand Image & Visual Consistency",
-                "t": "Creative concepts and visual guidelines that keep every campaign consistent with a brand’s identity and heritage, for international luxury and premium brands such as Moët & Chandon, Hennessy, Porsche, Lamborghini, BMW and Visa."
+                "t": "Creative concepts and visual guidelines that keep every campaign consistent with a brand’s identity and heritage, for international luxury and premium brands."
           },
           {
                 "h": "Editorial & Visual Direction",
-                "t": "Editorial direction and visual identity of Hammock Magazine, an independent art and fashion publication: imagery for articles and social media, fashion editorials from concept to publication, and stories on fashion, photography, art and culture."
+                "t": "Editorial direction and visual identity of an independent art and fashion publication: imagery for articles and social media, fashion editorials from concept to publication, and stories on fashion, photography, art and culture."
           },
           {
                 "h": "Editorial Planning, Writing & Publishing",
-                "t": "Topics, angles and formats for the magazine, with an editorial calendar built around fashion, art and cultural events. Articles and interviews with designers, artists and creative figures; editing, proofreading and fact-checking; coordinating writers, photographers and contributors from brief to publication; publishing on WordPress and adapting stories for Instagram and Facebook."
+                "t": "Topics, angles and formats, with an editorial calendar built around fashion, art and cultural events. Articles and interviews with designers, artists and creative figures; editing, proofreading and fact-checking; coordinating writers, photographers and contributors from brief to publication; publishing on WordPress and adapting stories for Instagram and Facebook."
           },
           {
-                "h": "Conception-Rédaction & Branded Content",
-                "t": "Editorial concepts, creative narratives and branded articles that turn brand identities and communication objectives into engaging stories, for brands such as Hennessy, Moët & Chandon, Louis XIII, Rolls-Royce, Glenfiddich and Campari Group (Aperol)."
+                "h": "Conception-Rédaction, Brand Storytelling & Branded Content",
+                "t": "Editorial concepts, creative narratives and branded articles for leading luxury, premium and international brands, translating brand identities and communication objectives into engaging editorial content: creative ideation, copywriting and storytelling across brand partnerships. Clients: Hennessy, Moët & Chandon, Louis XIII, Rolls-Royce, Volvo, Mazda, Hyundai, Glenfiddich, Jägermeister, Glenmorangie, Absolut, Hendrick’s, Campari Group (Aperol), Radisson, Carrefour and Lilly Vanilly."
           },
           {
                 "h": "Social Media & Content Strategy",
-                "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories) for Hammock Magazine, from creation and publishing to community engagement, growing the community to 55K+ followers. I also worked with influencers, running gifting with partner brands such as Moët & Chandon."
+                "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories), from creation and publishing to community engagement, growing a digital community to 55K+ followers, plus influencer gifting with partner brands."
           },
           {
                 "h": "Creative & Team Management",
                 "t": "Leading creative teams and external collaborators, managing production workflows and priorities, and running several editorial and commercial projects at once."
           }
     ]
+
 
 
 
