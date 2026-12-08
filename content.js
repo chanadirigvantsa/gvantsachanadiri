@@ -3,40 +3,52 @@
 // click "Download content.js", and replace this file with the downloaded one.
 window.SITE = {
   // Home page "What I do" boxes
-  "sides": {"c": {"h": "Content & editorial strategy", "p": "The thinking: what gets made, for whom, and in what voice.", "li": ["Strategy for launches, campaigns and brand moments", "Narratives, content pillars and tone of voice", "Editorial planning, writing and editing", "Web and social: Instagram, TikTok, creator-led formats"]}, "p": {"h": "Creative direction & production", "p": "The making: concepts, visuals and the team that brings them to life.", "li": ["Concepts and visual direction for campaigns", "End-to-end production and budgeting, from brief to rollout", "Leading a team of 10 across content, social, film and styling", "Clients, agencies, influencers and partners"]}},
+  "sides": {"c": {"h": "Content & social media strategy", "p": "The thinking: what gets made, for whom, and in what voice.", "li": ["Strategy for launches, campaigns and brand moments", "Narratives, content pillars and tone of voice", "Editorial planning, writing and editing", "Community building and moderation: 55K+ community grown from zero", "Reporting and KPIs to improve what works"]}, "p": {"h": "Creative direction & production", "p": "The making: concepts, visuals and the team that brings them to life.", "li": ["Concepts, creative briefs and visual direction", "Short videos and visuals made in-house (CapCut, Premiere, Photoshop)", "End-to-end production, from brief to rollout", "Leading a team of 10 across content, social, film and styling", "Clients, agencies, influencers and partners"]}},
   // About Me page
   "ABOUT": {
-    "h": "Brand Image, Content & Communications Manager",
+    "h": "Brand Content, Image & Editorial | Luxury & Premium Brands",
     "sub": "I shape what brands say and how they look, from the first brief to the final image.",
     "cv": [{"h": "Education", "it": [["Master’s in Communication, Media and Creative Industries", "Sciences Po Paris, School of Management and Impact", "2024 – 2026"], ["Bachelor’s in Journalism and Communication", "Tbilisi State University", "2014 – 2018"]]}, {"h": "Certifications", "it": [["Fashion and Sustainability: Understanding Luxury Fashion", "London College of Fashion × Kering", "2023"], ["Understanding Fashion: From Business to Culture", "Institut Français de la Mode", "2023"], ["Sustainable Practices Across the Fashion Ecosystem", "Parsons School of Design", "2023"]]}, {"h": "Languages", "it": [["French", "C1", ""], ["English", "C2", ""], ["Georgian", "Native", ""]]}],
     "sec": [
-      {
-        "h": "Content Strategy",
-        "t": "I decide what a brand should say and when: launches, campaigns and key moments, each with a clear narrative, content pillars and tone of voice."
-      },
-      {
-        "h": "Creative Direction",
-        "t": "Concepts, moodboards, image references and creative briefs, shaped by a constant eye on trends, art and photography."
-      },
-      {
-        "h": "Shoots & Production",
-        "t": "Fashion, beauty and product shoots run end to end, often for several brands at once: photographers, talent, suppliers, schedules, retouching and final delivery."
-      },
-      {
-        "h": "Brand Image",
-        "t": "Visual guidelines that keep every image true to a brand’s identity and heritage, with social-first formats built for Instagram."
-      },
-      {
-        "h": "Editorial & Social",
-        "t": "As editorial lead of an art and fashion magazine: topics, fashion editorials, interviews and a recognisable Instagram look, from photo selection and layout to type and copy."
-      }
+          {
+                "h": "Image & Visual Content Production",
+                "t": "End-to-end photo and video productions for fashion, beauty, spirits, automotive and product campaigns, from creative briefing and pre-production to shoot coordination, retouching and final asset delivery. Photographers, directors, stylists, retouchers, makeup artists and talent, with quality, timelines and budgets in check."
+          },
+          {
+                "h": "Brand Image & Visual Consistency",
+                "t": "Creative concepts and visual guidelines that keep every campaign consistent with a brand’s identity and heritage, for international luxury and premium brands."
+          },
+          {
+                "h": "Editorial & Visual Direction",
+                "t": "Editorial direction and visual identity of an independent art and fashion publication: imagery for articles and social media, fashion editorials from concept to publication, and stories on fashion, photography, art and culture."
+          },
+          {
+                "h": "Editorial Planning, Writing & Publishing",
+                "t": "Topics, angles and formats, with an editorial calendar built around fashion, art and cultural events. Articles and interviews with designers, artists and creative figures; editing, proofreading and fact-checking; coordinating writers, photographers and contributors from brief to publication; publishing on WordPress and adapting stories for Instagram and Facebook."
+          },
+          {
+                "h": "Conception-Rédaction, Brand Storytelling & Branded Content",
+                "t": "Editorial concepts, creative narratives and branded articles for leading luxury, premium and international brands, translating brand identities and communication objectives into engaging editorial content: creative ideation, copywriting and storytelling across brand partnerships. Clients: Hennessy, Moët & Chandon, Louis XIII, Rolls-Royce, Volvo, Mazda, Hyundai, Glenfiddich, Jägermeister, Glenmorangie, Absolut, Hendrick’s, Campari Group (Aperol), Radisson, Carrefour and Lilly Vanilly."
+          },
+          {
+                "h": "Social Media & Content Strategy",
+                "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories), from creation and publishing to community engagement, growing a digital community to 55K+ followers, and working with influencers."
+          },
+          {
+                "h": "Creative & Team Management",
+                "t": "Leading creative teams and external collaborators, managing production workflows and priorities, and running several editorial and commercial projects at once."
+          }
     ]
+
+
+
+
   },
-  "title": "Brand Image, Content & Communications Manager",
+  "title": "Brand Content, Image & Editorial | Luxury & Premium Brands",
   // Menu order
   "NAV": ["work", "social", "articles", "about"],
   // Menu and page titles
-  "T": { "n1": "Brand Content", "n2": "Social Media Content", "n3": "Personal Project", "n4": "About Me", "w1": "Brand Content", "s1": "Social Media Content", "p0": "Personal Project", "n6": "Articles & Fashion Shoots", "ar1": "Articles & Fashion Shoots", "h7": "Articles & Fashion Shoots", "ar2": "Editorial stories on art, fashion, photography, cinema and architecture.", "f1": "Brand Image, Content & Communications Manager", "f2": "Chanadirigvanca@gmail.com", "h1": "What I do", "h3": "Social Media Content", "h4": "All social media content" },
+  "T": { "n1": "Brand Content", "n2": "Social Media Content", "n3": "Personal Project", "n4": "About Me", "w1": "Brand Content", "s1": "Social Media Content", "p0": "Personal Project", "n6": "Articles & Fashion Shoots", "ar1": "Articles & Fashion Shoots", "h7": "Articles & Fashion Shoots", "ar2": "Editorial stories on art, fashion, photography, cinema and architecture.", "f1": "Brand Content, Image & Editorial | Luxury & Premium Brands", "f2": "Chanadirigvanca@gmail.com", "h1": "What I do", "h3": "Social Media Content", "h4": "All social media content" },
   // Social Media projects shown on the home page
   "HOMEIG": ["hennessy", "lamborghini", "visa"],
   "L": { "email": "Chanadirigvanca@gmail.com", "li": "https://www.linkedin.com/in/gvantsa-chanadiri-65882520b/", "ig": "https://instagram.com/your-handle" },
@@ -193,7 +205,7 @@ window.SITE = {
   ],
   "name": "Gvantsa Chanadiri",
   "sub": "Luxury, fashion, beauty, art and culture",
-  "intro": "I shape what brands say and how they look, from the first brief to the final image.",
+  "intro": "External communications, brand content, image and editorial for luxury and premium brands, from the creative brief to the final asset.",
   "bw": false,
   "P": [
     {
@@ -234,7 +246,7 @@ window.SITE = {
     {
       "id": "milandesignweek", "vf": 1,
       "res": "Built the whole content strategy for Milan Design Week and created innovative Instagram storytelling formats, publishing live through stories, reels and videos, alongside long-form documentary videos and articles.",
-      "cl": "TBC",
+      "cl": "Hammock Magazine",
       "s": "b",
       "b": "Milan Design Week",
       "t": "Live Instagram coverage and documentary content",
@@ -473,7 +485,7 @@ window.SITE = {
   "SP": [
     {"id":"hearher","keepig":1,"car":[{"t":"Carousel: HEAR HER","imgs":["images/hearher/hearher-01.jpg","images/hearher/hearher-02.jpg","images/hearher/hearher-03.jpg","images/hearher/hearher-04.jpg"]},{"t":"Carousel: HEAR HER – part 2","imgs":["images/hearher/hearher-05.jpg","images/hearher/hearher-06.jpg","images/hearher/hearher-07.jpg","images/hearher/hearher-08.jpg"]},{"t":"Carousel: HEAR HER – part 3","imgs":["images/hearher/hearher-09.jpg","images/hearher/hearher-10.jpg","images/hearher/hearher-11.jpg","images/hearher/hearher-12.jpg"]}],"n":"HEAR HER","y":"","d":"DJ live sets with women electronic music artists","u":"https://","r": "Developing the concept and producing a series of live DJ sets for Instagram","cl":"Hammock Magazine","ch":"Give visibility to women artists in electronic music through a series of live DJ sets.","res":"Produced and published a series of DJ live sets with women electronic music artists on Instagram."},
     {"vids":[{"t":"Black Sea Jazz Festival, Batumi","v":"images/blackseajazz/blackseajazz-film.mp4","p":"images/blackseajazz/blackseajazz-film.jpg","ar":"9/16"},{"t":"Black Sea Jazz Festival, Batumi – part 2","v":"images/blackseajazz/blackseajazz-film-2.mp4","p":"images/blackseajazz/blackseajazz-film-2.jpg","ar":"9/16"},{"t":"Black Sea Jazz Festival, Batumi – part 3","v":"images/blackseajazz/blackseajazz-film-3.mp4","p":"images/blackseajazz/blackseajazz-film-3.jpg","ar":"9/16"}],"id":"blackseajazz","n":"Black Sea Jazz Festival","y":"","d":"Social media content and live coverage of the festival","u":"https://","r": "Building the social content strategy, covering the festival live and producing the videos","cl":"Black Sea Jazz Festival","ch":"Bring the atmosphere of the Black Sea Jazz Festival in Batumi to social media audiences.","res":"Created social media content and live video coverage of the festival, from the city and the venues to the concerts and DJ sets."},
-    { "vids": [{"t": "Villa Borsani, Alcova 2024", "v": "images/milandesignweek/alcova-villa-borsani.mp4", "p": "images/milandesignweek/alcova-villa-borsani.jpg", "ar": "9/16"}, {"t": "Villa Bagatti Valsecchi, Alcova 2024", "v": "images/milandesignweek/alcova-villa-bagatti.mp4", "p": "images/milandesignweek/alcova-villa-bagatti.jpg", "ar": "9/16"}, {"t": "Milan Design Week 2024 across the city", "v": "images/milandesignweek/milan-city.mp4", "p": "images/milandesignweek/milan-city.jpg", "ar": "9/16"}], "id": "milandesignweek", "r": "Building the content strategy, creating Instagram storytelling formats, covering the event live through stories, reels and videos, and producing long-form documentary videos and articles", "n": "Milan Design Week", "y": "2024", "d": "Live Instagram coverage and documentary content", "u": "https://", "cl": "TBC", "ch": "Cover Milan Design Week, one of the most important events in design, live and in depth for Hammock Magazine’s audience.", "res": "Built the whole content strategy for Milan Design Week and created innovative Instagram storytelling formats, publishing live through stories, reels and videos, alongside long-form documentary videos and articles." },
+    { "vids": [{"t": "Villa Borsani, Alcova 2024", "v": "images/milandesignweek/alcova-villa-borsani.mp4", "p": "images/milandesignweek/alcova-villa-borsani.jpg", "ar": "9/16"}, {"t": "Villa Bagatti Valsecchi, Alcova 2024", "v": "images/milandesignweek/alcova-villa-bagatti.mp4", "p": "images/milandesignweek/alcova-villa-bagatti.jpg", "ar": "9/16"}, {"t": "Milan Design Week 2024 across the city", "v": "images/milandesignweek/milan-city.mp4", "p": "images/milandesignweek/milan-city.jpg", "ar": "9/16"}], "id": "milandesignweek", "r": "Building the content strategy, creating Instagram storytelling formats, covering the event live through stories, reels and videos, and producing long-form documentary videos and articles", "n": "Milan Design Week", "y": "2024", "d": "Live Instagram coverage and documentary content", "u": "https://", "cl": "Hammock Magazine", "ch": "Cover Milan Design Week, one of the most important events in design, live and in depth for Hammock Magazine’s audience.", "res": "Built the whole content strategy for Milan Design Week and created innovative Instagram storytelling formats, publishing live through stories, reels and videos, alongside long-form documentary videos and articles." },
     { "vids": [{"t": "Venice Art Biennale, Giardini", "v": "images/venicebiennale/venice-giardini.mp4", "p": "images/venicebiennale/venice-giardini.jpg"}, {"t": "Venice Art Biennale × Visa, live coverage", "v": "images/venicebiennale/venice-film.mp4", "p": "images/venicebiennale/venice-film.jpg"}, {"t": "Venice Architecture Biennale × Visa, Georgian Pavilion", "v": "images/venicebiennale/venice-architecture.mp4", "p": "images/venicebiennale/venice-architecture.jpg"}, {"t": "Venice Biennale, Dries Van Noten", "v": "images/venicebiennale/venice-dries-van-noten.mp4", "p": "images/venicebiennale/venice-dries-van-noten.jpg"}], "id": "venicebiennale", "r": "Building the content strategy, creating Instagram storytelling formats, covering the event live through stories, reels and videos, and producing long-form documentary videos and articles", "n": "Venice Biennale", "y": "2022–2025", "d": "Live Instagram coverage of the Art and Architecture Biennale", "u": "https://", "yt": [], "cl": "Visa", "ch": "In collaboration with Visa, cover the Venice Biennale, one of the most important events in art and architecture, live and in depth for Hammock Magazine’s audience.", "res": "In collaboration with Visa, built the whole content strategy for the Venice Biennale and created innovative Instagram storytelling formats, publishing live through stories, reels and videos, alongside long-form documentary videos and articles." },
     {"vids": [{"t": "Hennessy Very Special × Felipe Pantone", "v": "images/hennessy/hennessy-film.mp4", "p": "images/hennessy/hennessy-film.jpg", "ar": "16/9"}, {"t": "Hennessy × NBA", "v": "images/hennessy/hennessy-nba.mp4", "p": "images/hennessy/hennessy-nba.jpg", "ar": "9/16"}], "id": "hennessy", "r": "Building the social content strategy, creating campaign content and producing the event video", "n": "Hennessy", "y": "2022", "d": "NBA campaign: social media content strategy", "u": "https://", "cl": "Hennessy", "ch": "Bring the Hennessy x NBA collaboration to Hennessy’s audience on social media and capture the brand’s NBA event on video.", "res": "Created the content for the Hennessy x NBA campaign and produced the video for the brand’s event, as part of Hammock’s ongoing partnership with Hennessy."},
     { "vids": [{"t": "Visa live concert reel", "v": "images/visa/visa-concert.mp4", "p": "images/visa/visa-concert.jpg", "ar": "9/16"}, {"t": "Visa live music event reel", "v": "images/visa/visa-festival.mp4", "p": "images/visa/visa-festival.jpg", "ar": "9/16"}], "id": "visa", "r": "Building the content strategy and creative direction, and creating Instagram reels and event content", "n": "Visa", "y": "2022", "d": "Instagram reels and content for Visa events", "u": "https://", "cl": "Visa", "ch": "Bring Visa’s events to life on Instagram and extend their reach beyond the people attending.", "res": "Created reels and Instagram content covering Visa’s events." },
