@@ -205,7 +205,7 @@ window.SITE = {
   ],
   "name": "Gvantsa Chanadiri",
   "sub": "Luxury, fashion, beauty, art and culture",
-  "intro": "External communications, brand content, social media content, image and editorial for luxury and premium brands, from the creative brief to the final asset.",
+  "intro": "External communications, brand content, social media content, image and editorial, from the creative brief to the final asset.",
   "bw": false,
   "P": [
     {
