@@ -23,6 +23,14 @@ window.SITE = {
                 "t": "Editorial direction and visual identity of Hammock Magazine, an independent art and fashion publication: imagery for articles and social media, fashion editorials from concept to publication, and stories on fashion, photography, art and culture."
           },
           {
+                "h": "Editorial Planning, Writing & Publishing",
+                "t": "Topics, angles and formats for the magazine, with an editorial calendar built around fashion, art and cultural events. Articles and interviews with designers, artists and creative figures; editing, proofreading and fact-checking; coordinating writers, photographers and contributors from brief to publication; publishing on WordPress and adapting stories for Instagram and Facebook."
+          },
+          {
+                "h": "Conception-Rédaction & Branded Content",
+                "t": "Editorial concepts, creative narratives and branded articles that turn brand identities and communication objectives into engaging stories, for brands such as Hennessy, Moët & Chandon, Louis XIII, Rolls-Royce, Glenfiddich and Campari Group (Aperol)."
+          },
+          {
                 "h": "Social Media & Content Strategy",
                 "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories) for Hammock Magazine, from creation and publishing to community engagement, growing the community to 55K+ followers. I also worked with influencers, running gifting with partner brands such as Moët & Chandon."
           },
@@ -31,6 +39,7 @@ window.SITE = {
                 "t": "Leading creative teams and external collaborators, managing production workflows and priorities, and running several editorial and commercial projects at once."
           }
     ]
+
 
 
   },
