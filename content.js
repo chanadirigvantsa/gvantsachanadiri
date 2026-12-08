@@ -32,7 +32,7 @@ window.SITE = {
           },
           {
                 "h": "Social Media & Content Strategy",
-                "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories), from creation and publishing to community engagement, growing a digital community to 55K+ followers, plus influencer gifting with partner brands."
+                "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories), from creation and publishing to community engagement, growing a digital community to 55K+ followers, and working with influencers."
           },
           {
                 "h": "Creative & Team Management",
