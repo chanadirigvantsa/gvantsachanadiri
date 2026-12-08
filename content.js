@@ -6,7 +6,7 @@ window.SITE = {
   "sides": {"c": {"h": "Content & social media strategy", "p": "The thinking: what gets made, for whom, and in what voice.", "li": ["Strategy for launches, campaigns and brand moments", "Narratives, content pillars and tone of voice", "Editorial planning, writing and editing", "Community building and moderation: 55K+ community grown from zero", "Reporting and KPIs to improve what works"]}, "p": {"h": "Creative direction & production", "p": "The making: concepts, visuals and the team that brings them to life.", "li": ["Concepts, creative briefs and visual direction", "Short videos and visuals made in-house (CapCut, Premiere, Photoshop)", "End-to-end production, from brief to rollout", "Leading a team of 10 across content, social, film and styling", "Clients, agencies, influencers and partners"]}},
   // About Me page
   "ABOUT": {
-    "h": "Communications, Editorial, Brand & Social Media Content | Luxury & Premium Brands",
+    "h": "Communications, Editorial, Brand & Social Media Content",
     "sub": "I shape what brands say and how they look, from the first brief to the final image.",
     "cv": [{"h": "Education", "it": [["Master’s in Communication, Media and Creative Industries", "Sciences Po Paris, School of Management and Impact", "2024 – 2026"], ["Bachelor’s in Journalism and Communication", "Tbilisi State University", "2014 – 2018"]]}, {"h": "Certifications", "it": [["Fashion and Sustainability: Understanding Luxury Fashion", "London College of Fashion × Kering", "2023"], ["Understanding Fashion: From Business to Culture", "Institut Français de la Mode", "2023"], ["Sustainable Practices Across the Fashion Ecosystem", "Parsons School of Design", "2023"]]}, {"h": "Languages", "it": [["French", "C1", ""], ["English", "C2", ""], ["Georgian", "Native", ""]]}],
     "sec": [
@@ -44,11 +44,11 @@ window.SITE = {
 
 
   },
-  "title": "Communications, Editorial, Brand & Social Media Content | Luxury & Premium Brands",
+  "title": "Communications, Editorial, Brand & Social Media Content",
   // Menu order
   "NAV": ["work", "social", "articles", "about"],
   // Menu and page titles
-  "T": { "n1": "Brand Content", "n2": "Social Media Content", "n3": "Personal Project", "n4": "About Me", "w1": "Brand Content", "s1": "Social Media Content", "p0": "Personal Project", "n6": "Articles & Fashion Shoots", "ar1": "Articles & Fashion Shoots", "h7": "Articles & Fashion Shoots", "ar2": "Editorial stories on art, fashion, photography, cinema and architecture.", "f1": "Communications, Editorial, Brand & Social Media Content | Luxury & Premium Brands", "f2": "Chanadirigvanca@gmail.com", "h1": "What I do", "h3": "Social Media Content", "h4": "All social media content" },
+  "T": { "n1": "Brand Content", "n2": "Social Media Content", "n3": "Personal Project", "n4": "About Me", "w1": "Brand Content", "s1": "Social Media Content", "p0": "Personal Project", "n6": "Articles & Fashion Shoots", "ar1": "Articles & Fashion Shoots", "h7": "Articles & Fashion Shoots", "ar2": "Editorial stories on art, fashion, photography, cinema and architecture.", "f1": "Communications, Editorial, Brand & Social Media Content", "f2": "Chanadirigvanca@gmail.com", "h1": "What I do", "h3": "Social Media Content", "h4": "All social media content" },
   // Social Media projects shown on the home page
   "HOMEIG": ["hennessy", "lamborghini", "visa"],
   "L": { "email": "Chanadirigvanca@gmail.com", "li": "https://www.linkedin.com/in/gvantsa-chanadiri-65882520b/", "ig": "https://instagram.com/your-handle" },
@@ -205,7 +205,7 @@ window.SITE = {
   ],
   "name": "Gvantsa Chanadiri",
   "sub": "Luxury, fashion, beauty, art and culture",
-  "intro": "External communications, brand content, social media content, image and editorial for luxury and premium brands, from the creative brief to the final asset.",
+  "intro": "External communications, brand content, social media content, image and editorial, from the creative brief to the final asset.",
   "bw": false,
   "P": [
     {
