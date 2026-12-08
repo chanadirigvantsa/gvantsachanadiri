@@ -6,38 +6,39 @@ window.SITE = {
   "sides": {"c": {"h": "Content & social media strategy", "p": "The thinking: what gets made, for whom, and in what voice.", "li": ["Strategy for launches, campaigns and brand moments", "Narratives, content pillars and tone of voice", "Editorial planning, writing and editing", "Community building and moderation: 55K+ community grown from zero", "Reporting and KPIs to improve what works"]}, "p": {"h": "Creative direction & production", "p": "The making: concepts, visuals and the team that brings them to life.", "li": ["Concepts, creative briefs and visual direction", "Short videos and visuals made in-house (CapCut, Premiere, Photoshop)", "End-to-end production, from brief to rollout", "Leading a team of 10 across content, social, film and styling", "Clients, agencies, influencers and partners"]}},
   // About Me page
   "ABOUT": {
-    "h": "Content & Social Media Manager | Brand Content",
+    "h": "Brand Content, Image & Editorial | Luxury & Premium Brands",
     "sub": "I shape what brands say and how they look, from the first brief to the final image.",
     "cv": [{"h": "Education", "it": [["Master’s in Communication, Media and Creative Industries", "Sciences Po Paris, School of Management and Impact", "2024 – 2026"], ["Bachelor’s in Journalism and Communication", "Tbilisi State University", "2014 – 2018"]]}, {"h": "Certifications", "it": [["Fashion and Sustainability: Understanding Luxury Fashion", "London College of Fashion × Kering", "2023"], ["Understanding Fashion: From Business to Culture", "Institut Français de la Mode", "2023"], ["Sustainable Practices Across the Fashion Ecosystem", "Parsons School of Design", "2023"]]}, {"h": "Languages", "it": [["French", "C1", ""], ["English", "C2", ""], ["Georgian", "Native", ""]]}],
     "sec": [
           {
-                "h": "Content & Social Media Strategy",
-                "t": "I decide what a brand should say and when: launches, campaigns and key moments, each with a clear narrative, content pillars, tone of voice and editorial plan, for luxury brands and, most recently, Renault Group. I track KPIs and report on what works."
+                "h": "Image & Visual Content Production",
+                "t": "End-to-end photo and video productions for fashion, beauty and product campaigns, from creative briefing and pre-production to shoot coordination, retouching and final asset delivery. Photographers, directors, stylists, retouchers, makeup artists and talent, with quality, timelines and budgets in check."
           },
           {
-                "h": "Community & Social Media",
-                "t": "As editorial and social media lead of an art and fashion magazine, I grew the community from zero to 55,000+ followers: daily posts, Stories and Reels, conversations and moderation. I also worked with influencers, running gifting with partner brands such as Moët & Chandon."
+                "h": "Brand Image & Visual Consistency",
+                "t": "Creative concepts and visual guidelines that keep every campaign consistent with a brand’s identity and heritage, for international luxury and premium brands such as Moët & Chandon, Hennessy, Porsche, Lamborghini, BMW and Visa."
           },
           {
-                "h": "Concepts & Creative Briefs",
-                "t": "Ideas, concepts, moodboards and creative briefs, shaped by a constant eye on trends, art and photography, with visual guidelines that keep every image true to a brand’s identity."
+                "h": "Editorial & Visual Direction",
+                "t": "Editorial direction and visual identity of Hammock Magazine, an independent art and fashion publication: imagery for articles and social media, fashion editorials from concept to publication, and stories on fashion, photography, art and culture."
           },
           {
-                "h": "Short Video & Visuals",
-                "t": "Reels, short videos and visuals made in-house with CapCut, Premiere Pro and Photoshop, with proofreading, subtitles and quality control before anything goes live."
+                "h": "Social Media & Content Strategy",
+                "t": "Content strategies, editorial calendars and platform-specific storytelling (posts, Reels, Stories) for Hammock Magazine, from creation and publishing to community engagement, growing the community to 55K+ followers. I also worked with influencers, running gifting with partner brands such as Moët & Chandon."
           },
           {
-                "h": "Shoots & Production",
-                "t": "Fashion, beauty and product shoots run end to end, often for several brands at once, leading a team of 10: photographers, talent, suppliers, schedules, retouching and final delivery."
+                "h": "Creative & Team Management",
+                "t": "Leading creative teams and external collaborators, managing production workflows and priorities, and running several editorial and commercial projects at once."
           }
     ]
 
+
   },
-  "title": "Content & Social Media Manager | Brand Content",
+  "title": "Brand Content, Image & Editorial | Luxury & Premium Brands",
   // Menu order
   "NAV": ["work", "social", "articles", "about"],
   // Menu and page titles
-  "T": { "n1": "Brand Content", "n2": "Social Media Content", "n3": "Personal Project", "n4": "About Me", "w1": "Brand Content", "s1": "Social Media Content", "p0": "Personal Project", "n6": "Articles & Fashion Shoots", "ar1": "Articles & Fashion Shoots", "h7": "Articles & Fashion Shoots", "ar2": "Editorial stories on art, fashion, photography, cinema and architecture.", "f1": "Content & Social Media Manager | Brand Content", "f2": "Chanadirigvanca@gmail.com", "h1": "What I do", "h3": "Social Media Content", "h4": "All social media content" },
+  "T": { "n1": "Brand Content", "n2": "Social Media Content", "n3": "Personal Project", "n4": "About Me", "w1": "Brand Content", "s1": "Social Media Content", "p0": "Personal Project", "n6": "Articles & Fashion Shoots", "ar1": "Articles & Fashion Shoots", "h7": "Articles & Fashion Shoots", "ar2": "Editorial stories on art, fashion, photography, cinema and architecture.", "f1": "Brand Content, Image & Editorial | Luxury & Premium Brands", "f2": "Chanadirigvanca@gmail.com", "h1": "What I do", "h3": "Social Media Content", "h4": "All social media content" },
   // Social Media projects shown on the home page
   "HOMEIG": ["hennessy", "lamborghini", "visa"],
   "L": { "email": "Chanadirigvanca@gmail.com", "li": "https://www.linkedin.com/in/gvantsa-chanadiri-65882520b/", "ig": "https://instagram.com/your-handle" },
@@ -194,7 +195,7 @@ window.SITE = {
   ],
   "name": "Gvantsa Chanadiri",
   "sub": "Luxury, fashion, beauty, art and culture",
-  "intro": "Former journalist, I create content and social media campaigns for brands, from the idea and the brief to the final post.",
+  "intro": "External communications, brand content, image and editorial for luxury and premium brands, from the creative brief to the final asset.",
   "bw": false,
   "P": [
     {
