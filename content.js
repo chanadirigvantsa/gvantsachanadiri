@@ -11,6 +11,10 @@ window.SITE = {
     "cv": [{"h": "Education", "it": [["Master’s in Communication, Media and Creative Industries", "Sciences Po Paris, School of Management and Impact", "2024 – 2026"], ["Bachelor’s in Journalism and Communication", "Tbilisi State University", "2014 – 2018"]]}, {"h": "Certifications", "it": [["Fashion and Sustainability: Understanding Luxury Fashion", "London College of Fashion × Kering", "2023"], ["Understanding Fashion: From Business to Culture", "Institut Français de la Mode", "2023"], ["Sustainable Practices Across the Fashion Ecosystem", "Parsons School of Design", "2023"]]}, {"h": "Languages", "it": [["French", "C1", ""], ["English", "C2", ""], ["Georgian", "Native", ""]]}],
     "sec": [
           {
+                "h": "Client & Account Management",
+                "t": "Main point of contact for international brands from brief to delivery: clarifying objectives, briefing creative and production teams, presenting recommendations, and keeping projects on time and on budget."
+          },
+          {
                 "h": "Image & Visual Content Production",
                 "t": "End-to-end photo and video productions for fashion, beauty, spirits, automotive and product campaigns, from creative briefing and pre-production to shoot coordination, retouching and final asset delivery. Photographers, directors, stylists, retouchers, makeup artists and talent, with quality, timelines and budgets in check."
           },
