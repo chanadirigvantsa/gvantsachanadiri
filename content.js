@@ -50,7 +50,7 @@ window.SITE = {
   },
   "title": "Communications, Editorial, Brand & Social Media Content",
   // Instagram carousels shown at the top of Articles, before Published Articles
-  "IGTOP": [{"u": "https://www.instagram.com/p/Dgp9r6iAKRf/", "t": ""}],
+  "IGTOP": [{"u": "https://www.instagram.com/p/Dgp9r6iAKRf/", "t": ""}, {"u": "https://www.instagram.com/p/Dgzo3aCgK6p/", "t": ""}],
   // Menu order
   "NAV": ["work", "social", "articles"],
   // Menu and page titles
