@@ -243,3 +243,5 @@ button.bct img{aspect-ratio:1240/1754}
 .igd i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.25}
 .igd i.on{opacity:1}
 @media(hover:none){.igp,.ign{display:none}}
+
+.igfd{display:flex;align-items:center;gap:48px;margin:10px 0 70px;flex-wrap:wrap}.igfd .phone{flex:0 0 auto;width:min(280px,72vw);aspect-ratio:540/1114;border:10px solid #111;border-radius:42px;overflow:hidden;background:#000;box-shadow:0 20px 50px rgba(0,0,0,.18)}.igfd .phone video{display:block;width:100%;height:100%;object-fit:cover}.igfdt{flex:1 1 280px;max-width:460px}.igfdt h2{margin:0 0 14px}.igfdt p{font-size:18px;margin:0 0 20px}@media(max-width:640px){.igfd{gap:28px;justify-content:center}}
