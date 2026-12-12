@@ -64,7 +64,7 @@ window.SITE = {
   "CAT": [{"id":"art","n":"Art"},{"id":"fashion","n":"Fashion"},{"id":"photography","n":"Photography"},{"id":"cinema","n":"Cinema"},{"id":"architecture","n":"Architecture"},{"id":"sport","n":"Sport"},{"id":"gastronomy","n":"Gastronomy"},{"id":"interviews","n":"Interviews"},{"id":"music","n":"Music"}],
   // Writing & Editorial pieces
   // Magazine articles (flipbooks): cover + page images, opened at #mag-<id>
-  "MAG": [
+  "MAG": [{"id": "comme-des-garcons", "top": 1, "h": "Comme des Garçons: Rei Kawakubo and Brian Griffin's 1989 Shoot in Georgia", "cover": "images/mag/comme-des-garcons/cover.jpg?v=2", "pages": ["images/mag/comme-des-garcons/page-01.jpg", "images/mag/comme-des-garcons/page-02.jpg", "images/mag/comme-des-garcons/page-03.jpg"], "cat": "fashion"}, 
     {"id": "david-owen", "h": "Interview with David Owen, Founder of IDEA", "cover": "images/mag/david-owen/cover.jpg", "pages": ["images/mag/david-owen/page-01.jpg", "images/mag/david-owen/page-02.jpg", "images/mag/david-owen/page-03.jpg"], "cat": "interviews"},
     {"id": "diane-pernet", "h": "Interview with Diane Pernet", "cover": "images/mag/diane-pernet/cover.jpg", "pages": ["images/mag/diane-pernet/page-01.jpg", "images/mag/diane-pernet/page-02.jpg"], "cat": "interviews"},
     {"id": "barnaba-fornasetti", "h": "Interview with Barnaba Fornasetti", "cover": "images/mag/barnaba-fornasetti/cover.jpg", "pages": ["images/mag/barnaba-fornasetti/page-01.jpg", "images/mag/barnaba-fornasetti/page-02.jpg", "images/mag/barnaba-fornasetti/page-03.jpg"], "cat": "interviews"},
