@@ -50,7 +50,7 @@ window.SITE = {
   },
   "title": "Communications, Editorial, Brand & Social Media Content",
   // Instagram carousels shown at the top of Articles, before Published Articles
-  "IGFEED": {"v": "images/hammockig/hammock-feed.mp4", "p": "images/hammockig/hammock-feed.jpg", "u": "https://www.instagram.com/hammockmagazine/", "h": "Hammock Magazine on Instagram", "t": "I managed the magazine's Instagram: planning the feed, editing posts and writing the copy, alongside its branded content for international brands."},
+  "IGFEED": {"v": "images/hammockig/hammock-feed.mp4", "p": "images/hammockig/hammock-feed.jpg", "u": "https://www.instagram.com/hammockmagazine/", "h": "Hammock Magazine on Instagram", "t": "I led the magazine's Instagram: social media content strategy, the content calendar and the creative direction of the feed, along with editing posts and writing the copy."},
   "IGTOP": [{"u": "https://www.instagram.com/p/Dgp9r6iAKRf/", "t": ""}, {"u": "https://www.instagram.com/p/Dgzo3aCgK6p/", "t": ""}],
   // Menu order
   "NAV": ["work", "social", "articles"],
