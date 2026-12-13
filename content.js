@@ -51,7 +51,7 @@ window.SITE = {
   "title": "Communications, Editorial, Brand & Social Media Content",
   // Instagram carousels shown at the top of Articles, before Published Articles
   "IGFEED": {"v": "images/hammockig/hammock-feed.mp4", "p": "images/hammockig/hammock-feed.jpg", "u": "https://www.instagram.com/hammockmagazine/", "h": "Hammock Magazine on Instagram", "t": "I led the magazine's Instagram, from social media strategy and the content calendar to the creative direction of the feed and the copy. I created content for both the magazine and its partner brands."},
-  "IGTOP": [{"u": "https://www.instagram.com/p/Dgp9r6iAKRf/", "t": "", "imgs": ["images/verapagava/vp-01.jpg", "images/verapagava/vp-02.jpg", "images/verapagava/vp-03.jpg", "images/verapagava/vp-04.jpg", "images/verapagava/vp-05.jpg"]}, {"u": "https://www.instagram.com/p/Dgzo3aCgK6p/", "t": ""}],
+  "IGTOP": [{"u": "https://www.instagram.com/p/Dgp9r6iAKRf/", "t": "", "imgs": ["images/verapagava/vp-01.jpg", "images/verapagava/vp-02.jpg", "images/verapagava/vp-03.jpg", "images/verapagava/vp-04.jpg", "images/verapagava/vp-05.jpg", "images/verapagava/vp-06.jpg", "images/verapagava/vp-07.jpg", "images/verapagava/vp-08.jpg", "images/verapagava/vp-09.jpg", "images/verapagava/vp-10.jpg", "images/verapagava/vp-11.jpg", "images/verapagava/vp-12.jpg", "images/verapagava/vp-13.jpg", "images/verapagava/vp-14.jpg", "images/verapagava/vp-15.jpg", "images/verapagava/vp-16.jpg", "images/verapagava/vp-17.jpg", "images/verapagava/vp-18.jpg"]}, {"u": "https://www.instagram.com/p/Dgzo3aCgK6p/", "t": ""}],
   // Menu order
   "NAV": ["work", "social", "articles"],
   // Menu and page titles
