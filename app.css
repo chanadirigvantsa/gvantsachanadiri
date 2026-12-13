@@ -256,6 +256,7 @@ h2.serif{font-size:clamp(24px,2.6vw,34px);line-height:1.15;letter-spacing:-.025e
 .bcr.mrow{display:flex;overflow-x:auto;gap:8px;scrollbar-width:thin;padding-bottom:6px}
 @media(min-width:701px){.bcr.mrow .bct{flex:0 0 calc((100% - 56px)/8)}}
 .ag.frow{display:flex;overflow-x:auto;gap:14px;scrollbar-width:thin;padding-bottom:6px;margin-top:0}
-.ag.frow>*{flex:0 0 calc((100% - 28px)/3);min-width:0}
-@media(max-width:700px){.ag.frow>*{flex:0 0 82%}}
+.ag.frow>*{flex:0 0 calc((100% - 56px)/5);min-width:0}
+@media(max-width:700px){.ag.frow>*{flex:0 0 62%}}
+.frow .igL{font-size:12px}
 .frow .cap>b:first-child,.frow .cap>b:first-child+br{display:none}
