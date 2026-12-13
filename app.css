@@ -249,3 +249,4 @@ button.bct img{aspect-ratio:1240/1754}
 .big{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.03em}
 h2.serif{font-size:clamp(24px,2.6vw,34px);line-height:1.15;letter-spacing:-.025em}
 .igfdt h2.serif{font-size:clamp(22px,2.2vw,28px)}
+.v34 .igc{max-width:none}.v34 .igt img{aspect-ratio:3/4;object-fit:cover}
