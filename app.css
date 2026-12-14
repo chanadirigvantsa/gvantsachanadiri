@@ -260,3 +260,4 @@ h2.serif{font-size:clamp(24px,2.6vw,34px);line-height:1.15;letter-spacing:-.025e
 @media(max-width:700px){.ag.frow>*{flex:0 0 62%}}
 .frow .igL{font-size:12px}
 .frow .cap>b:first-child,.frow .cap>b:first-child+br{display:none}
+.bcr.mrow+.bcr.mrow{margin-top:14px}
